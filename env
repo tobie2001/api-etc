@@ -1,0 +1,25 @@
+# Database (Neon.tech)
+#DB_HOST=ep-calm-base-amc7z2ly-pooler.c-5.us-east-1.aws.neon.tech
+#DB_PORT=5432
+#DB_USERNAME=neondb_owner
+#DB_PASSWORD=npg_MmZy6LEdx2fF
+#DB_DATABASE=neondb
+#DATABASE_URL=postgresql://neondb_owner:npg_MmZy6LEdx2fF@ep-calm-base-amc7z2ly-pooler.c-5.us-east-1.aws.neon.tech/neondb?sslmode=require
+
+# Database (PostgreSQL Local)
+DB_HOST=localhost
+DB_PORT=5432
+DB_USERNAME=postgres
+DB_PASSWORD=postgres
+DB_DATABASE=ETC
+DATABASE_URL=postgresql://postgres:postgres@localhost:5432/ETC
+
+# JWT
+JWT_SECRET=votre-secret-jwt
+
+# SMTP
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=afriday2026@gmail.com
+SMTP_PASS=fgpq fxul jpdf oroo
+MAIL_FROM=afriday2026@gmail.com
